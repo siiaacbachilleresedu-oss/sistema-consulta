@@ -1,0 +1,1 @@
+function consultar(){document.getElementById('res').style.display='block';}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sistema de Consulta</title>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header><h1>Sistema de Consulta de Documentos</h1><p>Versión demostrativa</p></header>
+<main class="card">
+<h2>Consulta</h2>
+<label>Folio</label><input id="folio" placeholder="Ingrese un folio">
+<button onclick="consultar()">Consultar</button>
+<section id="res" class="hidden">
+<h3>Resultado</h3>
+<table>
+<tr><th>Nombre</th><td><b>CASTILLO RAMÍREZ AMÉRICA</b></td></tr>
+<tr><th>CURP</th><td>CARA000000MEXXXX00</td></tr>
+<tr><th>Plantel</th><td>Plantel Demostración</td></tr>
+<tr><th>Documento</th><td>Certificado</td></tr>
+<tr><th>Estado</th><td class="ok">VIGENTE</td></tr>
+</table>
+<div class="qr">QR DEMO</div>
+</section>
+</main>
+<footer>Proyecto demostrativo • América Castillo</footer>
+<script src="script.js"></script>
+</body></html>
